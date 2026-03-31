@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My:Projects</title>
+    <meta name="description" content="Explore selected projects by Omar Ayman Aliwa." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="photo/703b6855-f51a-46ab-bb75-453808177e7f_0_watermark.jpeg" type="image/jpeg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body data-page="projects">
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="brand">Projects</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" data-nav="home">Home</a></li>
+          <li><a href="about.html" data-nav="about">About</a></li>
+          <li><a href="projects.html" data-nav="projects">Projects</a></li>
+          <li><a href="contact.html" data-nav="contact">Contact</a></li>
+          <li>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+              <span class="theme-icon" id="themeIcon">🌙</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container page-section" id="abut">
+      <h1 class="section-title">My Projects</h1>
+      <p class="lead">A collection of projects focused on technology, innovation, and practical impact.</p>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="photo/Screenshot 2026-03-25 165743.png" alt="Smart attendance system" />
+          <div class="project-content">
+            <h2>Smart attendance system</h2>
+            <p>
+            "An automated system that tracks attendance accurately and efficiently, saving time and effort."
+            </p>
+            <a href="https://face-nfc-guardian.lovable.app/" class="project-link" target="_blank" rel="noopener noreferrer">https://face-nfc-guardian.lovable.app/</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="photo/Screenshot 2026-03-25 170054.png" alt="Kids Area,fun-zone" />
+          <div class="project-content">
+            <h2>Kids Area</h2>
+            <p>"An interactive Kids Area website designed to create a safe and enjoyable environment for children, with seamless
+            communication between clients and the owner."</p>
+            <a href="https://happy-fun-zone.lovable.app" class="project-link" target="_blank" rel="noopener noreferrer">https://happy-fun-zone.lovable.app</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="photo/Screenshot 2026-03-25 171015.png" alt="Personal Resource Website placeholder" />
+          <div class="project-content">
+            <h2> The Joker</h2>
+            <p>
+            "The Joker is Master English an interactive platform designed to make learning English easy, fun, and accessible for everyone."
+            </p>
+            <a href="https://joker-english-academy.lovable.app" class="project-link" target="_blank" rel="noopener noreferrer">https://joker-english-academy.lovable.app</a>
+          </div>
+        </article>
+
+
+        <article class="project-card">
+          <img src="photo/Screenshot 2026-03-25 172952.png" alt="Personal Resource Website placeholder" />
+          <div class="project-content">
+            <h2> Omar-Tech</h2>
+            <p>
+          "An AI-powered platform that helps users create, refine, and optimize prompts for generating high-quality digital
+          content and applications."
+            </p>
+            <a href="https://miro-prompt-craft.lovable.app" class="project-link" target="_blank" rel="noopener noreferrer">https://miro-prompt-craft.lovable.app</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="photo/fir.png" alt="Personal Resource Website placeholder" />
+          <div class="project-content">
+            <h2> fire-fighting robot</h2>
+            <p>
+          "A fire-fighting robot designed to detect and extinguish fires automatically, improving safety and reducing human risk."
+            </p>
+            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">Project link</a>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Omar Ayman Aliwa. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Lightbox: full-screen project image viewer -->
+    <div class="lightbox" id="projectLightbox" aria-hidden="true">
+      <button class="lightbox-close" type="button" aria-label="Close image viewer">&times;</button>
+      <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous image">&#10094;</button>
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="Next image">&#10095;</button>
+
+      <div class="lightbox-inner">
+        <img class="lightbox-image" src="" alt="" />
+        <div class="lightbox-caption"></div>
+      </div>
+    </div>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <span>↑</span>
+    </button>
+  </body>
+</html>

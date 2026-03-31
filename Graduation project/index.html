@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My: Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio website of Omar Ayman Aliwa, a high school student passionate about programming, technology, and innovative projects."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="photo/703b6855-f51a-46ab-bb75-453808177e7f_0_watermark.jpeg" type="image/jpeg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="brand">my: Portfolio</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" data-nav="home">Home</a></li>
+          <li><a href="about.html" data-nav="about">About</a></li>
+          <li><a href="projects.html" data-nav="projects">Projects</a></li>
+          <li><a href="contact.html" data-nav="contact">Contact</a></li>
+          <li>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+              <span class="theme-icon" id="themeIcon">🌙</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <p class="accent">Welcome to my portfolio</p>
+          <h1 class="hero-name" data-full-name="Omar Ayman Aliwa">
+            Omar <span class="hero-name-highlight">Ayman</span> Aliwa
+          </h1>
+          <p class="tagline">
+          "Full-Stack Web Developer passionate about building modern, scalable web applications that make an impact."
+          </p>
+          <a class="btn btn-primary" href="projects.html">View My Projects</a>
+        </div>
+      </section>
+
+      <section class="highlights container">
+        <article class="card">
+          <h2>Future Developer</h2>
+          <p>
+            Building practical digital solutions and exploring modern technologies to support communities.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Innovation Mindset</h2>
+          <p>
+            Focused on creating projects that combine creativity, impact, and technical skills.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Continuous Learning</h2>
+          <p>
+            Dedicated to improving every day through real projects, teamwork, and self-development.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Omar Ayman Aliwa | Full-Stack Developer</p>
+      </div>
+    </footer>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <span>↑</span>
+    </button>
+  </body>
+</html>

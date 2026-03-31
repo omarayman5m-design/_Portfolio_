@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My:Skills</title>
+    <meta name="description" content="Learn more about Omar Ayman Aliwa and his skills and interests." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="photo/703b6855-f51a-46ab-bb75-453808177e7f_0_watermark.jpeg" type="image/jpeg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body data-page="about">
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="brand">My:Skills</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" data-nav="home">Home</a></li>
+          <li><a href="about.html" data-nav="about">About</a></li>
+          <li><a href="projects.html" data-nav="projects">Projects</a></li>
+          <li><a href="contact.html" data-nav="contact">Contact</a></li>
+          <li>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+              <span class="theme-icon" id="themeIcon">🌙</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container page-section" id="abut">
+      <h1 class="section-title">About Me</h1>
+      <p class="lead">
+        I am a second-year technical high school student at We School of Applied Technology. I strive
+        to develop myself and learn new skills, especially in programming and innovative projects for
+        society and the environment.
+      </p>
+
+      <div class="grid-two"id="sklls">
+        <section class="card">
+          <h2>Skills</h2>
+          <div class="skills-split" >
+            <div class="skills-group">
+              <h3>Frontend</h3>
+              <ul class="tag-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Tailwind CSS</li>
+                <li>Bootstrap</li>
+              </ul>
+            </div>
+            <div class="skills-group">
+              <h3>Backend</h3>
+              <ul class="tag-list">
+                <li>python</li>
+                <li>sql</li>
+                <li>mysql</li> 
+                <li>database</li>
+                <li>datastructure</li>
+                <li>algorithm</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="card">
+          <h2>Interests</h2>
+          <ul class="simple-list">
+            <li>Programming</li>
+            <li>Web development</li>
+            <li>Environment-friendly projects</li>
+            <li>Medical technology projects</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer" id="foter">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Omar Ayman Aliwa. All rights reserved.</p>
+      </div>
+    </footer>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <span>↑</span>
+    </button>
+  </body>
+</html>
